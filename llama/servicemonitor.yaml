@@ -17,7 +17,7 @@
       interval: "30s",
       params: {
         model: [
-          "Qwen-3.8-27B",
+          "Qwen4-35B-A3B",
         ],
       },
       bearerTokenSecret: {

@@ -17,7 +17,7 @@
   ],
   images: [{
     name: "docker.io/yanwk/comfyui-boot",
-    newTag: "cu130-slim-v2-20261202@sha256:dccff16a41b6b4ecee0cf3e9ec2d8783dad65620b97225a4585d87e5468f79ae",
+    newTag: "cu130-slim-v2-20261209@sha256:83b1a591d87a209efd6cbcfd031b2b49305ef05dc507220c3c7093b5323448b5",
   }],
   configMapGenerator: [{
     name: "comfyui-config",

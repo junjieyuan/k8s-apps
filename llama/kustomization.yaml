@@ -18,7 +18,7 @@
   ],
   images: [{
     name: "ghcr.io/ggml-org/llama.cpp",
-    newTag: "server-cuda13-v1.1.1@sha256:48f9775defb9f661099330bd5ca1ffdfedb06d40a1ec27df3752c4381b4d24b0",
+    newTag: "server-cuda13-v1.2.0@sha256:bc70737abfc6ff7cdd487a561bd09489452158d5a283b5d1323ce0b112331b7a",
   }],
   configMapGenerator: [{
     name: "models-config",

@@ -42,7 +42,7 @@
           resources: {
             limits: {
               nvidia.com/gpu: "1",
-              memory: "32Gi",
+              memory: "28Gi",
             },
             requests: {
               nvidia.com/gpu: "1",

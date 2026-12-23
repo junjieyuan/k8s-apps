@@ -3,6 +3,10 @@
 # Only non-default values are listed; see the upstream chart for all options:
 # https://github.com/kubernetes-sigs/headlamp/blob/main/charts/headlamp
 {
+  # Chart default is null (no RBAC managed); headlamp needs the cluster-admin binding.
+  clusterRoleBinding: {
+    create: true,
+  },
   # Prevent the dashboard from starving other workloads on this shared cluster.
   resources: {
     requests: {

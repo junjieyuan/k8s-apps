@@ -19,6 +19,9 @@
         model: [
           "Qwen4-35B-A3B",
         ],
+        autoload: [
+          "false",
+        ],
       },
       bearerTokenSecret: {
         name: "llama-key",
